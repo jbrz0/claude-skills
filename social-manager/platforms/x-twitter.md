@@ -6,7 +6,7 @@ Generate engaging, authentic X/Twitter posts and threads that drive conversation
 
 - **Character limit**: 280 characters per tweet
 - **Thread length**: 3-5 tweets (occasionally longer if necessary)
-- **Optimal posting times** (Bangkok timezone):
+- **Optimal posting times** (example times for GMT+7, shift to your audience's timezone):
   - Morning: 7:00-9:00 AM
   - Lunch: 12:00-1:00 PM
   - Evening: 6:00-8:00 PM

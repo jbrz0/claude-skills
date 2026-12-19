@@ -141,7 +141,7 @@ Your content is distributed across these topics:
 - Life optimization content
 - Biohacking and improvement
 
-**With os-media:**
+**With agency-os:**
 - Content creation workflows
 - Video and podcast ideas
 - Cross-platform promotion

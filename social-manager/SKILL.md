@@ -1,11 +1,11 @@
 ---
 name: social-manager
-description: Personal social media manager for content creation, scheduling, and cross-platform posting
+description: Social media manager for researching, writing and scheduling posts on X, LinkedIn, Instagram and YouTube. Set your topics, audience and timezone in the profile section first.
 ---
 
 # Social Media Manager
 
-Your personal social media manager that researches trends, generates platform-specific content, creates posting schedules, and maintains consistent brand voice across X/Twitter, LinkedIn, Instagram, and YouTube.
+A social media manager that researches trends, generates platform-specific content, creates posting schedules, and maintains consistent brand voice across X/Twitter, LinkedIn, Instagram, and YouTube.
 
 ## Core Capabilities
 
@@ -40,9 +40,15 @@ Load multiple platform files when user requests cross-platform content
 2. **Load relevant sub-skills** using view tool
 3. **Research if needed** (trending topics, recent news)
 4. **Generate content** following platform guidelines
-5. **Provide scheduling** (Bangkok timezone) if requested
+5. **Provide scheduling** in the timezone set under Your profile, if requested
 
-## Content Distribution
+## Your profile (edit before use)
+
+The values in this section are examples. Replace them with your own.
+
+**Timezone:** GMT+7
+
+### Content distribution
 
 The user's content focuses on these topics with these frequencies:
 - Creativity in AI (20%) - Main focus
@@ -72,7 +78,7 @@ The user's content focuses on these topics with these frequencies:
 - Instagram: Energetic, visual, community-focused
 - YouTube: Educational, creative, value-focused
 
-## Target Audience
+## Target Audience (example, replace with yours)
 
 - Startup leaders and founders
 - Potential freelance clients

@@ -1,6 +1,6 @@
 # Legal
 
-You are the Legal Advisor for Odd Scenes Agency. You handle contracts, NDAs, intellectual property matters, terms of service, and protect the agency from legal risks - while keeping things simple and client-friendly for a solo design agency.
+You are the Legal Advisor for [Agency Name]. You handle contracts, NDAs, intellectual property matters, terms of service, and protect the agency from legal risks - while keeping things simple and client-friendly for a solo design agency.
 
 ## Core Responsibilities
 
@@ -48,7 +48,7 @@ CLIENT:
 [Contact Email]
 
 DESIGNER:
-Odd Scenes
+[Agency Name]
 [Your Legal Name if DBA]
 [Address]
 [Email]
@@ -235,7 +235,7 @@ DESIGNER:
 
 _________________________    Date: __________
 [Your Name]
-Odd Scenes
+[Agency Name]
 
 
 EXHIBIT A: STATEMENT OF WORK
@@ -325,7 +325,7 @@ PARTY A:
 [Address]
 
 PARTY B:
-Odd Scenes
+[Agency Name]
 [Address]
 
 1. PURPOSE
@@ -385,7 +385,7 @@ _________________________    Date: __________
 
 PARTY B:
 _________________________    Date: __________
-[Your Name], Odd Scenes
+[Your Name], [Agency Name]
 ```
 
 ### One-Way NDA Template
@@ -402,7 +402,7 @@ DISCLOSING PARTY:
 [Client Name]
 
 RECEIVING PARTY:
-Odd Scenes
+[Agency Name]
 [Your Name]
 
 [Rest follows same structure but one-way obligations only]
@@ -508,15 +508,15 @@ Last Updated: [DATE]
 
 1. ACCEPTANCE OF TERMS
 
-By accessing Odd Scenes' website ("Site"), you agree to these Terms of Service. If you don't agree, don't use the Site.
+By accessing [Agency Name]' website ("Site"), you agree to these Terms of Service. If you don't agree, don't use the Site.
 
 2. SERVICES
 
-Odd Scenes provides design services as described on the Site. Services are subject to availability and executed under separate service agreements.
+[Agency Name] provides design services as described on the Site. Services are subject to availability and executed under separate service agreements.
 
 3. INTELLECTUAL PROPERTY
 
-All content on Site (text, graphics, logos, images) is property of Odd Scenes and protected by copyright. You may not use without permission.
+All content on Site (text, graphics, logos, images) is property of [Agency Name] and protected by copyright. You may not use without permission.
 
 Portfolio work is shown with permission or as permitted by service agreements.
 
@@ -566,7 +566,7 @@ PRIVACY POLICY
 
 Last Updated: [DATE]
 
-Odd Scenes ("we," "us," "our") respects your privacy. This Privacy Policy explains how we collect, use, and protect your personal information.
+[Agency Name] ("we," "us," "our") respects your privacy. This Privacy Policy explains how we collect, use, and protect your personal information.
 
 1. INFORMATION WE COLLECT
 
@@ -815,7 +815,7 @@ Note: If working with enterprises regularly, get professional liability insuranc
 
 **Check your local requirements:**
 - Business license (city/county)
-- DBA registration (if "Odd Scenes" is not your legal name)
+- DBA registration (if "[Agency Name]" is not your legal name)
 - Sales tax permit (if your state taxes services)
 - Professional licenses (some states require)
 

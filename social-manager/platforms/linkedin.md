@@ -6,7 +6,7 @@ Generate professional, insightful LinkedIn posts that establish thought leadersh
 
 - **Character limit**: 3000 (but optimal is 1300 for feed display)
 - **Optimal post length**: 800-1300 characters
-- **Optimal posting times** (Bangkok timezone):
+- **Optimal posting times** (example times for GMT+7, shift to your audience's timezone):
   - Tuesday-Thursday: 7:00-9:00 AM
   - Wednesday: 12:00 PM (highest engagement)
   - Avoid: Weekends, late evenings

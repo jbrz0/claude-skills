@@ -40,7 +40,7 @@ Specific date range or platform focus
 
 ## Optimal Posting Times
 
-All times in **Bangkok timezone (GMT+7)**
+Example times in GMT+7. Convert them to the timezone set in SKILL.md.
 
 **X/Twitter:**
 - Morning: 7:00-9:00 AM

@@ -7,7 +7,7 @@ Generate visual-first Instagram content that's scannable, engaging, and communit
 - **Caption limit**: 2200 characters
 - **Optimal caption**: 150-200 characters (3 punchy bullets)
 - **Hashtags**: 5-10 relevant, placed in first comment
-- **Optimal posting times** (Bangkok timezone):
+- **Optimal posting times** (example times for GMT+7, shift to your audience's timezone):
   - Weekdays: 12:00-1:00 PM, 7:00-9:00 PM
   - Weekends: 11:00 AM-12:00 PM
 

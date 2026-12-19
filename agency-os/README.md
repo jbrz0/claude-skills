@@ -1,4 +1,4 @@
-# Odd Scenes Agency - AI Operating System
+# [Agency Name] - AI Operating System
 
 An AI-powered operating system for running a boutique software design agency. This skill coordinates an entire team of specialized AI agents to handle client work, business operations, and lead generation.
 
@@ -15,7 +15,7 @@ The system is designed for a solo agency founder who wants to automate everythin
 
 ## Architecture
 ```bash
-/os-media/
+/agency-os/
 ├── SKILL.md # (Chief of Staff - coordinates everything)
 ├── README.md # (this file)
 ├── /product-team # (client deliverables)

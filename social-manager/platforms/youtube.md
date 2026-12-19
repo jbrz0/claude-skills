@@ -427,7 +427,7 @@ Before publishing, verify:
 
 ## Optimal Upload Times
 
-**Bangkok timezone:**
+**Example times (GMT+7), shift to your audience's timezone:**
 - Tuesday: 2:00-4:00 PM
 - Thursday: 2:00-4:00 PM
 - Saturday: 11:00 AM-1:00 PM
